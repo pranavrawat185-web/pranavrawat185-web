@@ -34,6 +34,16 @@ A computer vision-based assistive communication project using eye gestures.
 ### 2. NEXUS AI
 An AI-powered desktop application featuring an AI chatbot and question paper generator using Google Gemini AI.
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranavrawat185-web&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavrawat185-web&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=pranavrawat185-web&theme=tokyonight&hide_border=true)
+
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/pranavrawat185-web
