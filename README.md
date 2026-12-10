@@ -47,5 +47,5 @@ An AI-powered desktop application featuring an AI chatbot and question paper gen
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/pranavrawat185-web
-- LinkedIn: Add your LinkedIn profile URL here.
--
+- LinkedIn: https://www.linkedin.com/in/pranav-rawat-9bab37430?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
